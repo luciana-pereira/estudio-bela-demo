@@ -1,0 +1,315 @@
+{
+  "$schema": "urn:luciana-pereira:portfolio-metadata:schema:1",
+  "schemaVersion": 1,
+  "id": "estudio-bela",
+  "slug": "estudio-bela",
+  "title": {
+    "pt": "Estúdio Bela",
+    "en": "Estúdio Bela"
+  },
+  "subtitle": {
+    "pt": "Plataforma web que desenvolvi para estúdios de beleza, com site público, login com controle de acesso por perfil e áreas de gestão. Frontend React e API FastAPI com PostgreSQL.",
+    "en": "Web platform I built for beauty studios, with a public website, login with role-based access control and management areas. React frontend and FastAPI API with PostgreSQL."
+  },
+  "category": "AppliedProject",
+  "badgeLabel": {
+    "pt": "Projeto aplicado",
+    "en": "Applied project"
+  },
+  "status": "InDevelopment",
+  "originType": "Personal",
+  "technologies": [
+    "React 18",
+    "TypeScript",
+    "Material UI",
+    "React Hook Form",
+    "React Router",
+    "FastAPI",
+    "SQLAlchemy",
+    "Alembic",
+    "Pydantic",
+    "PostgreSQL",
+    "JWT",
+    "bcrypt",
+    "Pytest",
+    "Jest",
+    "Testing Library",
+    "Docker",
+    "Vercel"
+  ],
+  "highlightNote": {
+    "pt": "Apliquei a identidade visual Bela Signature a todas as telas, com tema único e tokens compartilhados. A página inicial não tem violações do axe-core de 360 a 1440 px.",
+    "en": "I applied the Bela Signature visual identity to every screen, with a single theme and shared tokens. The home page has no axe-core violations from 360 to 1440 px."
+  },
+  "context": {
+    "pt": "Desenvolvi o Estúdio Bela para reunir, numa plataforma web, a presença digital de um estúdio de beleza e a gestão do relacionamento com clientes: um site público que apresenta os serviços, cadastro e login de clientes e áreas autenticadas para clientes, profissionais e administração.\nCadastro, login, sessão, recuperação de senha, clientes e catálogo de serviços funcionam de ponta a ponta, com a API FastAPI e validação na tela e no servidor. Controlo o acesso por perfil (administrador, profissional e cliente) na API e nas rotas do frontend. As telas de agendamento, agenda dos profissionais, cadastro de profissionais, estoque, avisos, relatório financeiro e início do cliente usam dados de demonstração e informam isso na própria tela.\nNa API, a autorização é conferida no servidor a cada requisição, o logout revoga o token e configurações ausentes ou inseguras impedem a inicialização. No frontend, uma camada de serviços concentra o cliente HTTP e a sessão, e a identidade Bela Signature vale para todas as telas.",
+    "en": "I built Estúdio Bela to bring a beauty studio's digital presence and client relationship management into a single web platform: a public website that presents the services, client sign-up and login, and authenticated areas for clients, professionals and administrators.\nSign-up, login, the session, password recovery, clients and the service catalog work end to end, with the FastAPI backend and validation both on screen and on the server. I control access by role (administrator, professional and client) in the API and in the frontend routes. The booking, professional schedule, professional registration, stock, notices, financial report and client home screens use demo data and say so on screen.\nIn the API, authorization is checked on the server on every request, logout revokes the token and missing or unsafe configuration prevents startup. In the frontend, a service layer holds the HTTP client and the session, and the Bela Signature identity applies to every screen."
+  },
+  "functionalRequirements": [
+    {
+      "pt": "Site público com início, serviços, time, institucional e contato (conteúdo estático). Implementado.",
+      "en": "Public website with home, services, team, about and contact sections (static content). Implemented."
+    },
+    {
+      "pt": "Cadastro com nome, e-mail e senha (mesma política de senha na tela e na API), login por e-mail e senha com token JWT e logout com revogação do token. Implementado e integrado.",
+      "en": "Sign-up with name, email and password (same password policy on screen and in the API), email and password login with a JWT and logout that revokes the token. Implemented and integrated."
+    },
+    {
+      "pt": "Recuperação de senha por link com token de uso único válido por 30 minutos, que encerra as sessões anteriores. Implementado na API e nas telas; a entrega do e-mail depende de um servidor SMTP configurado.",
+      "en": "Password recovery through a link with a single-use token valid for 30 minutes, which ends previous sessions. Implemented in the API and on screen; email delivery depends on a configured SMTP server."
+    },
+    {
+      "pt": "Controle de acesso por perfil (administrador, profissional e cliente) na API e nas rotas do frontend, com o menu lateral de acordo com o perfil confirmado pelo servidor. Implementado.",
+      "en": "Role-based access control (administrator, professional and client) in the API and in the frontend routes, with the side menu following the role confirmed by the server. Implemented."
+    },
+    {
+      "pt": "Cadastro e listagem de clientes por administrador e profissional, com CPF e telefone mascarados nas respostas, e catálogo de serviços (preço e duração) visível a todos os perfis, com cadastro só pelo administrador. Implementado e integrado.",
+      "en": "Client registration and listing by administrators and professionals, with tax ID and phone masked in responses, and a service catalog (price and duration) visible to every role, with registration by administrators only. Implemented and integrated."
+    },
+    {
+      "pt": "Agendamento, agenda dos profissionais, cadastro de profissionais, estoque, avisos, início do cliente e relatório financeiro com exportação em CSV e PDF. Telas com dados de demonstração identificados, sem API. Parcialmente implementado.",
+      "en": "Booking, professional schedule, professional registration, stock, notices, client home and a financial report with CSV and PDF export. Screens use labeled demo data and have no API. Partially implemented."
+    },
+    {
+      "pt": "Menu de acessibilidade com aumento e redução do texto, escala de cinza, alto contraste, contraste negativo, links sublinhados e fonte OpenDyslexic. Implementado no frontend.",
+      "en": "Accessibility menu with larger and smaller text, grayscale, high contrast, negative contrast, underlined links and the OpenDyslexic font. Implemented in the frontend."
+    },
+    {
+      "pt": "Agendamentos na API. Não implementado: só o modelo de dados existe.",
+      "en": "Appointments in the API. Not implemented: only the data model exists."
+    }
+  ],
+  "nonFunctionalRequirements": [
+    {
+      "pt": "Acessibilidade: referência WCAG 2.2 AA. Página inicial sem violações do axe-core (regras WCAG 2.x A/AA) de 360 a 1440 px; contraste dos pares de cores calculado; link para pular ao conteúdo, foco visível e idioma da página definidos. Testes manuais com teclado, leitor de tela e zoom não foram realizados.",
+      "en": "Accessibility: WCAG 2.2 AA reference. Home page with no axe-core violations (WCAG 2.x A/AA rules) from 360 to 1440 px; contrast of the color pairs calculated; skip link, visible focus and page language set. Manual tests with keyboard, screen reader and zoom have not been performed."
+    },
+    {
+      "pt": "Responsividade: layout com larguras de referência de 360, 390, 768, 1024 e 1440 px; página inicial sem rolagem horizontal nessas larguras. Sem testes em dispositivos reais.",
+      "en": "Responsiveness: layout with reference widths of 360, 390, 768, 1024 and 1440 px; home page without horizontal scrolling at those widths. No testing on real devices."
+    },
+    {
+      "pt": "Segurança: senhas com bcrypt, JWT HS256 com revogação, autorização conferida no servidor, CORS com origens explícitas e configuração ausente ou insegura impedindo a inicialização da API.",
+      "en": "Security: bcrypt password hashing, HS256 JWT with revocation, authorization checked on the server, CORS with explicit origins and missing or unsafe configuration preventing the API from starting."
+    },
+    {
+      "pt": "Privacidade: CPF e telefone mascarados nas respostas, erros de validação sem repetir os dados enviados e token de sessão guardado só no sessionStorage. O cadastro não apresenta termos de uso nem política de privacidade.",
+      "en": "Privacy: tax ID and phone masked in responses, validation errors that do not echo submitted data and the session token kept only in sessionStorage. Sign-up does not present terms of use or a privacy policy."
+    }
+  ],
+  "architecture": {
+    "summary": {
+      "pt": "Organizei a aplicação em duas partes no mesmo repositório. O frontend é uma SPA React 18 com TypeScript, criada com Create React App, com Material UI, React Router e React Hook Form, e um tema próprio baseado nos tokens Bela Signature. Uma camada de serviços concentra o cliente HTTP (endereço da API em REACT_APP_API_URL, JWT só no cabeçalho Authorization), os contratos de autenticação e de catálogo e a sessão, que guarda só o token no sessionStorage e lê o perfil em /users/me. O backend é uma API REST FastAPI com SQLAlchemy, Pydantic e migrações Alembic, organizada em rotas (/auth, /users, /clients, /salon-services), serviços, modelos e schemas, com autorização por perfil e revogação de tokens. O banco é PostgreSQL. As duas partes têm configuração de implantação na Vercel.",
+      "en": "I organized the application into two parts in a single repository. The frontend is a React 18 SPA with TypeScript, built with Create React App, using Material UI, React Router and React Hook Form, with its own theme based on the Bela Signature tokens. A service layer holds the HTTP client (API address in REACT_APP_API_URL, JWT only in the Authorization header), the authentication and catalog contracts and the session, which keeps only the token in sessionStorage and reads the role from /users/me. The backend is a FastAPI REST API with SQLAlchemy, Pydantic and Alembic migrations, organized into routes (/auth, /users, /clients, /salon-services), services, models and schemas, with role-based authorization and token revocation. The database is PostgreSQL. Both parts have Vercel deployment configuration."
+    },
+    "diagram": ".portfolio/images/estudio-bela/architecture.webp",
+    "diagramDescription": {
+      "pt": "Três blocos ligados da esquerda para a direita. O frontend SPA React (páginas públicas; área logada com AppShell, menu por perfil e RequireAuth em cada rota; camada de serviços com cliente HTTP único, authApi, catalogApi e erros tipados; sessão com só o token no sessionStorage e perfil lido em /users/me; identidade Bela Signature) troca JSON por HTTP com a API FastAPI, enviando o JWT no cabeçalho Authorization. A API (rotas /auth, /users, /clients e /salon-services; senha com bcrypt, JWT HS256 de 30 minutos, revogação no logout e versão de sessão; autorização pelo perfil lido do banco; validação e mascaramento de CPF e telefone; configuração validada ao iniciar e SMTP opcional na recuperação de senha) acessa o PostgreSQL pelo SQLAlchemy. O bloco do banco lista as oito tabelas, o esquema criado por create_all e por migrações Alembic, e as regras de integridade. Abaixo, uma faixa mostra a requisição autenticada em seis passos: login, emissão do token, sessão no navegador, chamada com Bearer, validação do token e autorização pelo perfil.",
+      "en": "Three blocks connected from left to right. The React SPA frontend (public pages; logged-in area with AppShell, a role-based menu and RequireAuth on every route; service layer with a single HTTP client, authApi, catalogApi and typed errors; session with only the token in sessionStorage and the role read from /users/me; Bela Signature identity) exchanges JSON over HTTP with the FastAPI API, sending the JWT in the Authorization header. The API (/auth, /users, /clients and /salon-services routes; bcrypt passwords, 30-minute HS256 JWT, revocation on logout and session version; authorization by the role read from the database; validation and masking of tax ID and phone; configuration validated at startup and optional SMTP for password recovery) reaches PostgreSQL through SQLAlchemy. The database block lists the eight tables, the schema created by create_all and Alembic migrations, and the integrity rules. Below, a band shows the authenticated request in six steps: login, token issuance, browser session, Bearer call, token validation and role-based authorization."
+    }
+  },
+  "adrs": [
+    {
+      "id": "ADR-001",
+      "title": {
+        "pt": "SPA React separada de uma API FastAPI",
+        "en": "React SPA separated from a FastAPI API"
+      },
+      "status": "Accepted",
+      "decision": {
+        "pt": "Mantenho frontend e backend como aplicações independentes no mesmo repositório (frontend/ e backend/), integradas por HTTP e JSON.",
+        "en": "I keep the frontend and backend as independent applications in the same repository (frontend/ and backend/), integrated over HTTP and JSON."
+      },
+      "evidence": [
+        {
+          "pt": "Diretórios frontend/ e backend/ com dependências próprias.",
+          "en": "frontend/ and backend/ directories with their own dependencies."
+        },
+        {
+          "pt": "vercel.json em cada parte.",
+          "en": "A vercel.json in each part."
+        }
+      ]
+    },
+    {
+      "id": "ADR-002",
+      "title": {
+        "pt": "Identidade visual Bela Signature",
+        "en": "Bela Signature visual identity"
+      },
+      "status": "Accepted",
+      "context": {
+        "pt": "A interface precisa de uma identidade única em todas as telas, com contraste suficiente em todos os pares de texto e fundo.",
+        "en": "The interface needs a single identity across every screen, with enough contrast in every text and background pair."
+      },
+      "decision": {
+        "pt": "Adotei a identidade Bela Signature: azul cobalto #2857EC para ação e navegação, laranja coral #FF6647 para destaque, neutro quente #F3EFE6, grafite #1C1E25 e branco, com Montserrat nos títulos e Inter no texto. Os tokens ficam em tokens.ts, que alimenta o tema do Material UI, e os mesmos valores existem como variáveis CSS em global.css. A identidade vale para todas as telas.",
+        "en": "I adopted the Bela Signature identity: cobalt blue #2857EC for actions and navigation, coral orange #FF6647 for highlights, warm neutral #F3EFE6, graphite #1C1E25 and white, with Montserrat for headings and Inter for text. The tokens live in tokens.ts, which feeds the Material UI theme, and the same values exist as CSS variables in global.css. The identity applies to every screen."
+      },
+      "consequences": [
+        {
+          "pt": "Branco sobre coral tem contraste 2,9:1 e não deve ser usado em texto; uso grafite sobre coral (5,74:1).",
+          "en": "White on coral has a 2.9:1 contrast and must not be used for text; I use graphite on coral (5.74:1)."
+        },
+        {
+          "pt": "Uma mudança de cor ou espaçamento precisa ser feita em tokens.ts e nas variáveis correspondentes de global.css.",
+          "en": "A color or spacing change has to be made in tokens.ts and in the matching variables of global.css."
+        }
+      ],
+      "evidence": [
+        {
+          "pt": "Código: frontend/src/theme/tokens.ts, theme.ts e global.css; componentes Brand e Layout.",
+          "en": "Code: frontend/src/theme/tokens.ts, theme.ts and global.css; Brand and Layout components."
+        },
+        {
+          "pt": "docs/DESIGN-SYSTEM.md, com os contrastes calculados.",
+          "en": "docs/DESIGN-SYSTEM.md, with the calculated contrasts."
+        }
+      ]
+    },
+    {
+      "id": "ADR-003",
+      "title": {
+        "pt": "Sessão com token no sessionStorage e perfil confirmado pelo servidor",
+        "en": "Session with the token in sessionStorage and the role confirmed by the server"
+      },
+      "status": "Accepted",
+      "context": {
+        "pt": "Dados de perfil guardados no navegador podem ser alterados por quem usa a página, e a interface não deve confiar neles para decidir o que mostrar.",
+        "en": "Role data stored in the browser can be changed by whoever uses the page, and the interface should not rely on it to decide what to show."
+      },
+      "decision": {
+        "pt": "Guardo só o JWT, no sessionStorage, envio-o só no cabeçalho Authorization e busco o perfil em /users/me a cada carga de página. Um 401 em qualquer chamada autenticada encerra a sessão local.",
+        "en": "I keep only the JWT, in sessionStorage, send it only in the Authorization header and fetch the role from /users/me on every page load. A 401 on any authenticated call ends the local session."
+      },
+      "consequences": [
+        {
+          "pt": "A sessão termina ao fechar a aba e o menu segue o perfil verificado pelo servidor. Cada carga de página faz uma chamada a mais à API.",
+          "en": "The session ends when the tab is closed and the menu follows the role verified by the server. Every page load makes one more API call."
+        }
+      ],
+      "evidence": [
+        {
+          "pt": "Código: frontend/src/services/session/ e services/auth/sessionController.ts, com testes Jest.",
+          "en": "Code: frontend/src/services/session/ and services/auth/sessionController.ts, with Jest tests."
+        }
+      ]
+    },
+    {
+      "id": "ADR-004",
+      "title": {
+        "pt": "Revogação de JWT no servidor",
+        "en": "Server-side JWT revocation"
+      },
+      "status": "Accepted",
+      "context": {
+        "pt": "Um JWT continua válido até expirar, mesmo depois do logout ou da troca de senha.",
+        "en": "A JWT stays valid until it expires, even after logout or a password change."
+      },
+      "decision": {
+        "pt": "Registro os tokens revogados no logout e mantenho uma versão de sessão por usuário, incrementada na troca e na redefinição de senha para encerrar as sessões anteriores.",
+        "en": "I record revoked tokens on logout and keep a session version per user, incremented on password change and reset to end previous sessions."
+      },
+      "consequences": [
+        {
+          "pt": "Cada requisição autenticada consulta o banco para conferir a revogação e a versão de sessão. As duas tabelas têm migração Alembic própria.",
+          "en": "Every authenticated request queries the database to check revocation and the session version. Both tables have their own Alembic migration."
+        }
+      ],
+      "evidence": [
+        {
+          "pt": "Código: backend/app/services/token_revocation.py e models/token_revocation.py; migração e4a7c2d95b18; testes em backend/security_tests.",
+          "en": "Code: backend/app/services/token_revocation.py and models/token_revocation.py; migration e4a7c2d95b18; tests in backend/security_tests."
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "tests": {
+      "pt": "O backend tem uma suíte Pytest de segurança e contratos que usa a aplicação real com SQLite temporário: autorização, recuperação de senha, JWT, revogação, CORS, clientes, serviços e validação. Os testes de backend/tests usam um PostgreSQL de teste. O frontend tem 504 testes Jest com Testing Library em 22 suítes: serviços, sessão, rotas, telas integradas e a montagem do App. O build de produção passa.",
+      "en": "The backend has a Pytest security and contract suite that uses the real application with a temporary SQLite database: authorization, password recovery, JWT, revocation, CORS, clients, services and validation. The tests in backend/tests use a test PostgreSQL database. The frontend has 504 Jest tests with Testing Library in 22 suites: services, session, routes, integrated screens and App mounting. The production build passes."
+    },
+    "security": {
+      "pt": "A API usa hash bcrypt, JWT HS256 com revogação, autorização por perfil no servidor, CORS com origens explícitas, resposta igual exista ou não a conta na recuperação de senha e validação da configuração na inicialização. O limite de pedidos de recuperação de senha é por conta, não por endereço IP.",
+      "en": "The API uses bcrypt hashing, HS256 JWT with revocation, server-side role-based authorization, CORS with explicit origins, the same password-recovery response whether or not the account exists and configuration validation at startup. The password-recovery request limit is per account, not per IP address."
+    },
+    "observability": {
+      "pt": "Não há logs estruturados, métricas nem monitoramento. A API registra falhas só com o tipo da exceção, sem tokens, senhas nem e-mails.",
+      "en": "There is no structured logging, metrics or monitoring. The API logs failures with the exception type only, without tokens, passwords or email addresses."
+    },
+    "delivery": {
+      "pt": "O backend tem Dockerfile e docker-compose para desenvolvimento, cada parte tem um vercel.json e o build do frontend exige REACT_APP_API_URL. Um script Node.js sem dependências (scripts/dev.mjs) inicia a API e o frontend juntos e só aceita um banco local escolhido explicitamente. O workflow de CI do GitHub Actions não corresponde à estrutura atual do repositório e não serve como verificação.",
+      "en": "The backend has a Dockerfile and docker-compose for development, each part has a vercel.json and the frontend build requires REACT_APP_API_URL. A dependency-free Node.js script (scripts/dev.mjs) starts the API and the frontend together and only accepts an explicitly chosen local database. The GitHub Actions CI workflow does not match the current repository structure and does not serve as a check."
+    }
+  },
+  "results": [
+    {
+      "kind": "Delivered",
+      "label": {
+        "pt": "API FastAPI com usuários, login JWT, logout com revogação, recuperação de senha, clientes e catálogo de serviços",
+        "en": "FastAPI API with users, JWT login, logout with revocation, password recovery, clients and a service catalog"
+      }
+    },
+    {
+      "kind": "Delivered",
+      "label": {
+        "pt": "Interface React com site público, cadastro, login, recuperação de senha e telas de gestão na identidade Bela Signature",
+        "en": "React interface with public site, sign-up, login, password recovery and management screens in the Bela Signature identity"
+      }
+    },
+    {
+      "kind": "Delivered",
+      "label": {
+        "pt": "Login, cadastro, sessão, recuperação de senha, clientes e serviços integrados à API",
+        "en": "Login, sign-up, session, password recovery, clients and services connected to the API"
+      }
+    },
+    {
+      "kind": "Measured",
+      "value": "0",
+      "label": {
+        "pt": "Violações do axe-core na página inicial, em seis larguras de 360 a 1440 px",
+        "en": "axe-core violations on the home page, at six widths from 360 to 1440 px"
+      }
+    },
+    {
+      "kind": "Measured",
+      "value": "504 de 504",
+      "label": {
+        "pt": "Testes Jest do frontend aprovados",
+        "en": "Frontend Jest tests passing"
+      }
+    },
+    {
+      "kind": "InValidation",
+      "label": {
+        "pt": "Entrega do e-mail de recuperação de senha, que depende de um servidor SMTP configurado",
+        "en": "Password-recovery email delivery, which depends on a configured SMTP server"
+      }
+    }
+  ],
+  "nextSteps": [
+    {
+      "pt": "Configurar um servidor SMTP e validar a entrega do e-mail de recuperação de senha.",
+      "en": "Configure an SMTP server and validate password-recovery email delivery."
+    },
+    {
+      "pt": "Criar as rotas de agendamento na API e conectar agendamento, agenda, profissionais, estoque, avisos e financeiro.",
+      "en": "Create the appointment routes in the API and connect booking, schedule, professionals, stock, notices and financial report."
+    },
+    {
+      "pt": "Criar migrações Alembic para clientes, serviços e agendamentos.",
+      "en": "Create Alembic migrations for clients, services and appointments."
+    },
+    {
+      "pt": "Validar a acessibilidade com testes manuais (teclado, leitor de tela e zoom de 200%) e em dispositivos móveis reais.",
+      "en": "Validate accessibility with manual tests (keyboard, screen reader and 200% zoom) and on real mobile devices."
+    },
+    {
+      "pt": "Ajustar o workflow de CI à estrutura do repositório.",
+      "en": "Align the CI workflow with the repository structure."
+    }
+  ],
+  "coverVisual": ".portfolio/images/estudio-bela/cover.webp",
+  "thumbnail": ".portfolio/images/estudio-bela/thumbnail.webp"
+}
