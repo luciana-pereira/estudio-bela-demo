@@ -1,0 +1,217 @@
+{
+  "product": "Estúdio Bela",
+  "source": {
+    "repository": "estudio-bela (privado)",
+    "commit": "e4a45c8fa23f1fbd7767179928dc670b2ecf2daa"
+  },
+  "builtAt": "2026-12-30T19:36:23.161Z",
+  "siteUrl": null,
+  "license": null,
+  "files": [
+    {
+      "path": "images/architecture.webp",
+      "sha256": "0bfbee288166d5f82c5849672a662b8fc23b928dc5ec7fb3954a6221a7b113d6",
+      "bytes": 135014
+    },
+    {
+      "path": "images/cover.webp",
+      "sha256": "827feb5c584d118792b7a2a21b9fd941b77b7722d39dab99abfb63cf5193e8f1",
+      "bytes": 73972
+    },
+    {
+      "path": "images/screenshot-dashboard.webp",
+      "sha256": "a011916c575b21052b562214441b22cf1c9463ada126927f2c10c030fc4a3e7e",
+      "bytes": 46066
+    },
+    {
+      "path": "images/screenshot-home.webp",
+      "sha256": "de12013121dc10d95c3482dd0f8ff951fb436aac70d255bcab3578423130b6ab",
+      "bytes": 79716
+    },
+    {
+      "path": "images/screenshot-login.webp",
+      "sha256": "26e7d190ff8ea3f31add05208acc0c0a3b46bea4b1c4afb2b479046b8442e052",
+      "bytes": 30884
+    },
+    {
+      "path": "images/thumbnail.webp",
+      "sha256": "1f0cf235be4977147e5c39013d597159baa4040d35e9f324180c8d421b9cf40e",
+      "bytes": 36514
+    },
+    {
+      "path": "NOTICES.md",
+      "sha256": "f54d0e19152cc1e489573814d0cb8cae6bd4cc362be8682130b8e249553e8b3d",
+      "bytes": 1465
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "dbeae5495d25ce3eed619fa5c002cfb50109b728e36763807bf851cea7e0ea3f",
+      "bytes": 4533
+    },
+    {
+      "path": "README.md",
+      "sha256": "d66e5e4d91f3751982d206f19e347e6a3d6e65df97598aa49938b33674179a30",
+      "bytes": 4584
+    },
+    {
+      "path": "site/android-chrome-192x192.png",
+      "sha256": "5e66e118c0ed8c8146e1e3aef14f3541bcb594eae581b6c3eb8f8ed52f74d3b6",
+      "bytes": 32226
+    },
+    {
+      "path": "site/android-chrome-512x512.png",
+      "sha256": "b9c34d8e4b4fe78d27968d9c1c7e6c1eb7e5eccf2493b80835bec7d09b9ee430",
+      "bytes": 222589
+    },
+    {
+      "path": "site/apple-touch-icon.png",
+      "sha256": "76a99f98d6165bfcf2cb7f94d1f39e784ba235fb5f0f084551bddb691dedf244",
+      "bytes": 29217
+    },
+    {
+      "path": "site/asset-manifest.json",
+      "sha256": "d8861d80c35e15986406b911cc46f8386763b491431e1a7e59b0c0bedc59efdf",
+      "bytes": 1764
+    },
+    {
+      "path": "site/favicon-16x16.png",
+      "sha256": "7d8fd0e418125e72e0c1d395ae2fdd2b5cf497dd054c7c44fecae7dc8e88fc1f",
+      "bytes": 690
+    },
+    {
+      "path": "site/favicon-32x32.png",
+      "sha256": "5bef329f08b376589e77998b9af06ab673a645a4f5ddfb121e09cf405e9dc926",
+      "bytes": 1644
+    },
+    {
+      "path": "site/favicon.ico",
+      "sha256": "5d9a9e526e82fad9d3153402f6fd044f4160d9862eee08b40f7e99ae8648493d",
+      "bytes": 15406
+    },
+    {
+      "path": "site/index.html",
+      "sha256": "2801cfd621377c1bb60a415e17e22e5324d268ce4a09a582c3d6bfbb850934a8",
+      "bytes": 1625
+    },
+    {
+      "path": "site/robots.txt",
+      "sha256": "e5ab0d231eeb01b4a982d1c79a6729cac9797ad15a69247e4f28ba6afc149b4c",
+      "bytes": 70
+    },
+    {
+      "path": "site/site.webmanifest",
+      "sha256": "7a9e07ce1f7386689917602ddc5a75750ad842e605ff764f67173529c181bf04",
+      "bytes": 263
+    },
+    {
+      "path": "site/static/css/main.cd70adf9.css",
+      "sha256": "2ae722a2fc5c13ce3c462e6fe26d1f84846c2f542353e188e3e29b8c95dff3a3",
+      "bytes": 20872
+    },
+    {
+      "path": "site/static/js/206.f1d2f07d.chunk.js",
+      "sha256": "cb6c162316b145a203d5eab42d7f6b7af428d3c64de84482a733a4e0ea2c5601",
+      "bytes": 4431
+    },
+    {
+      "path": "site/static/js/239.2f975f62.chunk.js",
+      "sha256": "c07e2602a104430c0184f81f36f216116635c94e4510d4184393761fa359283b",
+      "bytes": 138248
+    },
+    {
+      "path": "site/static/js/52.4f121151.chunk.js",
+      "sha256": "4da74f6725b2a39ac2853877168221cdcaa16dd6f90803ec62376d9d66939e04",
+      "bytes": 202873
+    },
+    {
+      "path": "site/static/js/52.4f121151.chunk.js.LICENSE.txt",
+      "sha256": "14df695afae02547795a493bf9378ec07ec67068d6289412b54e3b2d7db0c626",
+      "bytes": 989
+    },
+    {
+      "path": "site/static/js/82.4671053a.chunk.js",
+      "sha256": "530b0199b7c05b03125c2eeeb03cde8cebd74cf5ca927b30c14302bc16a6ac3d",
+      "bytes": 22817
+    },
+    {
+      "path": "site/static/js/82.4671053a.chunk.js.LICENSE.txt",
+      "sha256": "369d0b9c0fe951c8d09e347122a23c668b09d5c3c21c3411cb5b89c682732402",
+      "bytes": 188
+    },
+    {
+      "path": "site/static/js/main.530a41b8.js",
+      "sha256": "b7bdda3778776e2b8bdf5ccde91ca77751fc37b2a5fbc3cbeab6af0b7fda81e4",
+      "bytes": 1466455
+    },
+    {
+      "path": "site/static/js/main.530a41b8.js.LICENSE.txt",
+      "sha256": "2bd58ed033f7bc8ff6a11b76aac14fb2abb379268413ee486ab1c9db1d3c575e",
+      "bytes": 13692
+    },
+    {
+      "path": "site/static/media/corte-feminino.76d25bca4be332c53ada.png",
+      "sha256": "e34635f9bed276d53bb1a4e399f6d98c11274fa5d7abd4e79d4a454626493629",
+      "bytes": 153252
+    },
+    {
+      "path": "site/static/media/corte-masculino.3bf395efdb9fae520500.png",
+      "sha256": "fc32d47e7cd3697d0a5eb73c290804ffbbccc37b4259c26e0af21141f724df74",
+      "bytes": 232306
+    },
+    {
+      "path": "site/static/media/hero-modelo.72e117540e9fa6b8b10d.webp",
+      "sha256": "102265592171defdb30922d22b409240b9da649791d9cf7efa6999e5f19bc9c2",
+      "bytes": 234710
+    },
+    {
+      "path": "site/static/media/OpenDyslexic-Italic.83bf4ce46d74c07c8c8d.woff2",
+      "sha256": "eb6a1bacf7e7c87a08116af4cd00a82064fbe61647b9a0d4d70a339890268f88",
+      "bytes": 112360
+    },
+    {
+      "path": "site/static/media/OpenDyslexic-Italic.f955d6aac6d588c51c48.woff",
+      "sha256": "ecff0dbfa64815df7210a7242fe71497d6a4d90fe9d8ea777c2b4cbe0b331278",
+      "bytes": 125348
+    },
+    {
+      "path": "site/static/media/OpenDyslexic-Regular.904b03b8ee84dff60d49.woff2",
+      "sha256": "f007004af3cda5d8076e57c943f8cc8d00a0da25988b1ae1048683d60e7cac1a",
+      "bytes": 115280
+    },
+    {
+      "path": "site/static/media/OpenDyslexic-Regular.faf7bb41c4bbb5a043ed.woff",
+      "sha256": "be2fbf9c1b0dddd39a182e497cb011b43ae588b2ebb80370377d2fffaa3b4c4a",
+      "bytes": 128784
+    },
+    {
+      "path": "site/static/media/penteado-feminino.5d94ca480a3abdc19896.png",
+      "sha256": "bcd8258061c1dcf65a7987c1445f018cbea16b83f50dbeef3fe80a0ccf133baa",
+      "bytes": 222547
+    },
+    {
+      "path": "site/static/media/penteado-feminino1.9d56f345e0b358f38ed4.png",
+      "sha256": "1516585c48b7e265a76b1df7aef5ee0811c9022448585f11770345ea2cdf0062",
+      "bytes": 109759
+    },
+    {
+      "path": "site/static/media/penteado-feminino2.58fec00e0c82d83d52ee.png",
+      "sha256": "2fa91d8071438b1044b97d4db58f2bde0ecd89e8085c94301e5b66f3c8bbe7f0",
+      "bytes": 390788
+    },
+    {
+      "path": "site/static/media/time-estudio-bela.097feef712b46508eb75.webp",
+      "sha256": "79886500e68273eee2b937dd25c21d00cbeba7acaec3d05420cd06ee7af1a911",
+      "bytes": 129216
+    },
+    {
+      "path": "site/static/media/woman-hair.c247c5bb021be270e8ca.png",
+      "sha256": "89161176da1068417e78e07a478a9edd9a64d87c9de21b4742ea57d29049057c",
+      "bytes": 116922
+    },
+    {
+      "path": "site/vercel.json",
+      "sha256": "e4cc366f6ac0ccea6c2fa046f865fb6b2dbc994282a303dea2e4ac454ca0cc2d",
+      "bytes": 644
+    }
+  ]
+}
