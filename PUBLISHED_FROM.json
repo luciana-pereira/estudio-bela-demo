@@ -2,9 +2,9 @@
   "product": "Estúdio Bela",
   "source": {
     "repository": "estudio-bela (privado)",
-    "commit": "e4a45c8fa23f1fbd7767179928dc670b2ecf2daa"
+    "commit": "b50e209b90794ed36c53cb7da0d41f8b5757e95c"
   },
-  "builtAt": "2026-12-30T19:36:23.161Z",
+  "builtAt": "2027-01-01T15:19:58.062Z",
   "siteUrl": null,
   "license": null,
   "files": [
@@ -44,6 +44,11 @@
       "bytes": 1465
     },
     {
+      "path": "portfolio.json",
+      "sha256": "71d09e86384b44c1a61f3dc0a99f43845632bf66b74d650fe8f00c280b6eec5d",
+      "bytes": 23321
+    },
+    {
       "path": "README.en.md",
       "sha256": "dbeae5495d25ce3eed619fa5c002cfb50109b728e36763807bf851cea7e0ea3f",
       "bytes": 4533
@@ -70,7 +75,7 @@
     },
     {
       "path": "site/asset-manifest.json",
-      "sha256": "d8861d80c35e15986406b911cc46f8386763b491431e1a7e59b0c0bedc59efdf",
+      "sha256": "d259a5555fd3023a27ac06b84f1cf46c7cd4b167e96042172a4d41c2be2d1f4e",
       "bytes": 1764
     },
     {
@@ -90,7 +95,7 @@
     },
     {
       "path": "site/index.html",
-      "sha256": "2801cfd621377c1bb60a415e17e22e5324d268ce4a09a582c3d6bfbb850934a8",
+      "sha256": "f82ddfd0995bcd639831608b9e7f172b2ab96d8e495cf6c46191aaf588f7cf28",
       "bytes": 1625
     },
     {
@@ -139,12 +144,12 @@
       "bytes": 188
     },
     {
-      "path": "site/static/js/main.530a41b8.js",
-      "sha256": "b7bdda3778776e2b8bdf5ccde91ca77751fc37b2a5fbc3cbeab6af0b7fda81e4",
-      "bytes": 1466455
+      "path": "site/static/js/main.28b3bde3.js",
+      "sha256": "0c5a215dbc70bfc7a25fea6af9eafa4178a91c2ebfa23af654e973941dcc82ac",
+      "bytes": 1466439
     },
     {
-      "path": "site/static/js/main.530a41b8.js.LICENSE.txt",
+      "path": "site/static/js/main.28b3bde3.js.LICENSE.txt",
       "sha256": "2bd58ed033f7bc8ff6a11b76aac14fb2abb379268413ee486ab1c9db1d3c575e",
       "bytes": 13692
     },

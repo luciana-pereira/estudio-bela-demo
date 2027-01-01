@@ -102,7 +102,6 @@
       "pt": "Organizei a aplicação em duas partes no mesmo repositório. O frontend é uma SPA React 18 com TypeScript, criada com Create React App, com Material UI, React Router e React Hook Form, e um tema próprio baseado nos tokens Bela Signature. Uma camada de serviços concentra o cliente HTTP (endereço da API em REACT_APP_API_URL, JWT só no cabeçalho Authorization), os contratos de autenticação e de catálogo e a sessão, que guarda só o token no sessionStorage e lê o perfil em /users/me. O backend é uma API REST FastAPI com SQLAlchemy, Pydantic e migrações Alembic, organizada em rotas (/auth, /users, /clients, /salon-services), serviços, modelos e schemas, com autorização por perfil e revogação de tokens. O banco é PostgreSQL. As duas partes têm configuração de implantação na Vercel.",
       "en": "I organized the application into two parts in a single repository. The frontend is a React 18 SPA with TypeScript, built with Create React App, using Material UI, React Router and React Hook Form, with its own theme based on the Bela Signature tokens. A service layer holds the HTTP client (API address in REACT_APP_API_URL, JWT only in the Authorization header), the authentication and catalog contracts and the session, which keeps only the token in sessionStorage and reads the role from /users/me. The backend is a FastAPI REST API with SQLAlchemy, Pydantic and Alembic migrations, organized into routes (/auth, /users, /clients, /salon-services), services, models and schemas, with role-based authorization and token revocation. The database is PostgreSQL. Both parts have Vercel deployment configuration."
     },
-    "diagram": ".portfolio/images/estudio-bela/architecture.webp",
     "diagramDescription": {
       "pt": "Três blocos ligados da esquerda para a direita. O frontend SPA React (páginas públicas; área logada com AppShell, menu por perfil e RequireAuth em cada rota; camada de serviços com cliente HTTP único, authApi, catalogApi e erros tipados; sessão com só o token no sessionStorage e perfil lido em /users/me; identidade Bela Signature) troca JSON por HTTP com a API FastAPI, enviando o JWT no cabeçalho Authorization. A API (rotas /auth, /users, /clients e /salon-services; senha com bcrypt, JWT HS256 de 30 minutos, revogação no logout e versão de sessão; autorização pelo perfil lido do banco; validação e mascaramento de CPF e telefone; configuração validada ao iniciar e SMTP opcional na recuperação de senha) acessa o PostgreSQL pelo SQLAlchemy. O bloco do banco lista as oito tabelas, o esquema criado por create_all e por migrações Alembic, e as regras de integridade. Abaixo, uma faixa mostra a requisição autenticada em seis passos: login, emissão do token, sessão no navegador, chamada com Bearer, validação do token e autorização pelo perfil.",
       "en": "Three blocks connected from left to right. The React SPA frontend (public pages; logged-in area with AppShell, a role-based menu and RequireAuth on every route; service layer with a single HTTP client, authApi, catalogApi and typed errors; session with only the token in sessionStorage and the role read from /users/me; Bela Signature identity) exchanges JSON over HTTP with the FastAPI API, sending the JWT in the Authorization header. The API (/auth, /users, /clients and /salon-services routes; bcrypt passwords, 30-minute HS256 JWT, revocation on logout and session version; authorization by the role read from the database; validation and masking of tax ID and phone; configuration validated at startup and optional SMTP for password recovery) reaches PostgreSQL through SQLAlchemy. The database block lists the eight tables, the schema created by create_all and Alembic migrations, and the integrity rules. Below, a band shows the authenticated request in six steps: login, token issuance, browser session, Bearer call, token validation and role-based authorization."
@@ -121,10 +120,6 @@
         "en": "I keep the frontend and backend as independent applications in the same repository (frontend/ and backend/), integrated over HTTP and JSON."
       },
       "evidence": [
-        {
-          "pt": "Diretórios frontend/ e backend/ com dependências próprias.",
-          "en": "frontend/ and backend/ directories with their own dependencies."
-        },
         {
           "pt": "vercel.json em cada parte.",
           "en": "A vercel.json in each part."
@@ -155,16 +150,6 @@
           "pt": "Uma mudança de cor ou espaçamento precisa ser feita em tokens.ts e nas variáveis correspondentes de global.css.",
           "en": "A color or spacing change has to be made in tokens.ts and in the matching variables of global.css."
         }
-      ],
-      "evidence": [
-        {
-          "pt": "Código: frontend/src/theme/tokens.ts, theme.ts e global.css; componentes Brand e Layout.",
-          "en": "Code: frontend/src/theme/tokens.ts, theme.ts and global.css; Brand and Layout components."
-        },
-        {
-          "pt": "docs/DESIGN-SYSTEM.md, com os contrastes calculados.",
-          "en": "docs/DESIGN-SYSTEM.md, with the calculated contrasts."
-        }
       ]
     },
     {
@@ -187,12 +172,6 @@
           "pt": "A sessão termina ao fechar a aba e o menu segue o perfil verificado pelo servidor. Cada carga de página faz uma chamada a mais à API.",
           "en": "The session ends when the tab is closed and the menu follows the role verified by the server. Every page load makes one more API call."
         }
-      ],
-      "evidence": [
-        {
-          "pt": "Código: frontend/src/services/session/ e services/auth/sessionController.ts, com testes Jest.",
-          "en": "Code: frontend/src/services/session/ and services/auth/sessionController.ts, with Jest tests."
-        }
       ]
     },
     {
@@ -214,12 +193,6 @@
         {
           "pt": "Cada requisição autenticada consulta o banco para conferir a revogação e a versão de sessão. As duas tabelas têm migração Alembic própria.",
           "en": "Every authenticated request queries the database to check revocation and the session version. Both tables have their own Alembic migration."
-        }
-      ],
-      "evidence": [
-        {
-          "pt": "Código: backend/app/services/token_revocation.py e models/token_revocation.py; migração e4a7c2d95b18; testes em backend/security_tests.",
-          "en": "Code: backend/app/services/token_revocation.py and models/token_revocation.py; migration e4a7c2d95b18; tests in backend/security_tests."
         }
       ]
     }
@@ -309,7 +282,5 @@
       "pt": "Ajustar o workflow de CI à estrutura do repositório.",
       "en": "Align the CI workflow with the repository structure."
     }
-  ],
-  "coverVisual": ".portfolio/images/estudio-bela/cover.webp",
-  "thumbnail": ".portfolio/images/estudio-bela/thumbnail.webp"
+  ]
 }
