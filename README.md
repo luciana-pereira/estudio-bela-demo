@@ -14,7 +14,7 @@ Desenvolvi o Estúdio Bela para concentrar, num único sistema, a presença on-l
 - **profissionais** consultam e cadastram clientes;
 - **administração** mantém o catálogo de serviços e acessa as áreas de gestão.
 
-Este repositório contém a versão compilada da interface, publicada para demonstração. O código-fonte é mantido em repositório privado.
+> **Este repositório contém exclusivamente os artefatos compilados e os arquivos necessários para executar a demonstração pública do Estúdio Bela. O código-fonte completo da aplicação, incluindo a interface e a API, é mantido em um repositório privado e não está disponível neste repositório.**
 
 ## Telas
 
